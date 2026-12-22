@@ -4,8 +4,8 @@ title: "LTEE variant calling"
 abstract: "Variant calling on three E. coli samples from the Long-Term Evolution Experiment"
 type: software
 authors:
-  - given-names: "supis"
-    family-names: "polihito"
+  - given-names: "Sultan Hafidzh"
+    family-names: "Polihito"
     email: "sultanpolihito30@gmail.com"
 repository-code: "https://github.com/supishironeko/ltee-project"
 license: MIT
