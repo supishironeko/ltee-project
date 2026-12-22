@@ -2,7 +2,9 @@
 
 Variant calling on three E. coli samples from the Long-Term Evolution Experiment
 
-Author: supis polihito
+Practice project from the Reproducible and Open Science lessons.
+
+Author: Sultan Hafidzh Polihito
 
 ## Reproduce the results
 
@@ -16,6 +18,10 @@ pixi run reproduce    # downloads the raw data and rebuilds every result
 
 `pixi run reproduce` must work on a fresh clone of this repository. A GitHub
 Action (`.github/workflows/reproduce.yml`) checks that on every push.
+
+## Get the data
+
+    pixi exec python scripts/download_data.py
 
 ## What is where
 
@@ -56,9 +62,3 @@ MIT, see `LICENSE`.
 ---
 Project layout generated from the Reproducible and Open Science project template
 (<https://github.com/khan-lab/cbio7501-f26/tree/main/templates/cookiecutter-repro-project>).
-
-Practice project from the Reproducible and Open Science lessons.
-
-## Get the data
-
-    pixi exec python scripts/download_data.py
