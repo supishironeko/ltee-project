@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25580420.svg)](https://doi.org/10.5281/zenodo.25580420)
 # LTEE variant calling
 
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
